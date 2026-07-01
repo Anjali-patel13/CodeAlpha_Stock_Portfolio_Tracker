@@ -1,0 +1,6 @@
+Stock Portfolio Report
+________________________________________
+Stock Name : MSFT
+Stock Price : $280
+Quantity : 5
+Total Investment : 1400
